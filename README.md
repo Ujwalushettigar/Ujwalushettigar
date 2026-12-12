@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="assets/profile-ascii-1500-topdown-120frames.gif" alt="Animated ASCII rendering of my profile photograph, written line by line from top to bottom" width="100%">
-</p>
+<img align="left" width="52%" src="assets/profile-ascii-1500-topdown-120frames.gif" alt="Animated ASCII rendering of my profile photograph, written line by line from top to bottom">
 
-[![Terminal session. whoami: Ujwal Shettigar. cat about.txt: CSE engineering student, full-stack developer, C++ and DSA learner, Linux enthusiast, AI and cybersecurity explorer, game development and graphics explorer. current_focus: C++ and DSA, full-stack applications, Linux and systems, AI and cybersecurity, graphics programming.](assets/about.svg)](assets/about.svg)
+<a href="assets/about.svg"><img align="right" width="46%" src="assets/about.svg" alt="Terminal session. whoami: Ujwal Shettigar. cat about.txt: CSE engineering student, full-stack developer, C++ and DSA learner, Linux enthusiast, AI and cybersecurity explorer, game development and graphics explorer. current_focus: C++ and DSA, full-stack applications, Linux and systems, AI and cybersecurity, graphics programming."></a>
+
+<br clear="all">
 
 [![Terminal: ujwal@github:~$ ./introduce.sh, cycling through CSE Student, Full-Stack Developer, C++ / DSA Learner, Linux Enthusiast, AI and Cybersecurity Explorer, Game Development and Graphics Explorer.](assets/hero.svg)](assets/hero.svg)
 
@@ -60,6 +60,8 @@
 ## CONTRIBUTIONS
 
 ![Line graph of Ujwalushettigar's real GitHub contributions over the last 31 days.](https://github-readme-activity-graph.vercel.app/graph?username=Ujwalushettigar&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=3fb950&area=true&area_color=58a6ff&hide_border=true&custom_title=contribution%20graph)
+
+![GitHub contribution snake animation: a snake eating the contribution graph cells of Ujwalushettigar.](https://raw.githubusercontent.com/Ujwalushettigar/Ujwalushettigar/output/github-contribution-grid-snake.svg)
 
 <img src="profile-3d-contrib/profile-night-green.svg" alt="3D view of Ujwalushettigar's GitHub contribution graph" width="100%">
 
